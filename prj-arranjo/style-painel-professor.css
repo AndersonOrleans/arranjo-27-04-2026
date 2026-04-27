@@ -1,0 +1,108 @@
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+/* ================= BODY ================= */
+body {
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ================= CONTAINER ================= */
+.container {
+    background: #ffffff;
+    padding: 35px 30px;
+    border-radius: 16px;
+    width: 100%;
+    max-width: 420px;
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.18);
+    text-align: center;
+}
+
+/* ================= TÍTULO ================= */
+h2 {
+    color: #0f172a;
+    margin-bottom: 10px;
+}
+
+/* ================= TEXTO ================= */
+.bem-vindo {
+    color: #475569;
+    margin-bottom: 6px;
+    font-size: 16px;
+}
+
+.usuario {
+    font-size: 14px;
+    color: #64748b;
+    margin-bottom: 25px;
+}
+
+/* ================= MENU ================= */
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* ================= BOTÕES ================= */
+.btn {
+    display: block;
+    padding: 12px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    color: #fff;
+    transition: 0.3s;
+    text-align: center;
+}
+
+/* Cadastrar */
+.btn.cadastrar {
+    background: #22c55e;
+}
+
+.btn.cadastrar:hover {
+    background: #16a34a;
+}
+
+/* Listar */
+.btn.listar {
+    background: #3b82f6;
+}
+
+.btn.listar:hover {
+    background: #2563eb;
+}
+
+/* Agenda (faltava isso) */
+.btn.agenda {
+    background: #8b5cf6;
+}
+
+.btn.agenda:hover {
+    background: #7c3aed;
+}
+
+/* Sair */
+.btn.sair {
+    background: #ef4444;
+}
+
+.btn.sair:hover {
+    background: #dc2626;
+}
+
+/* ================= RESPONSIVO ================= */
+@media (max-width: 480px) {
+    .container {
+        padding: 25px;
+    }
+}
